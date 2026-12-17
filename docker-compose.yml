@@ -1,5 +1,5 @@
 services:
-  spud:
+  roshi:
     build: .
     env_file: .env
     environment:

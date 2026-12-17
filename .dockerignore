@@ -1,0 +1,12 @@
+# Keep secrets and local tooling out of the image (env_file supplies .env at run time).
+.env
+.venv
+.git
+.claude
+.superpowers
+.pytest_cache
+**/__pycache__
+docs
+tests
+AGENTS.md
+CLAUDE.md
