@@ -1,0 +1,4 @@
+# Syllable counts that win over the CMU Pronouncing Dictionary.
+# Use for words CMU lacks, or where its first-listed pronunciation reads wrong.
+humanise: 3
+mechanicalise: 5
