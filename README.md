@@ -1,7 +1,8 @@
 # Roshi
 
-Roshi is a Zen master who lives in RadioSpiral's Discord. He replies only in haiku: exactly
-5-7-5 syllables, every time. His images come from two worlds side by side: classical Zen
+Roshi is a Zen master who lives in RadioSpiral's Discord. He speaks mostly in haiku: his own,
+made fresh at exactly 5-7-5 syllables, or ones Mike has written for him. Now and then he
+answers with a Spud-flavored one-liner instead. His images come from two worlds side by side: classical Zen
 (moon, frost, crane, cedar, temple bell, empty bowl, the seasons) and RadioSpiral's own
 (drone, static, long tones, the needle, the night stream, headphones, listeners in the dark).
 Brian Eno's Oblique Strategies are part of his vocabulary.
@@ -9,6 +10,33 @@ Brian Eno's Oblique Strategies are part of his vocabulary.
 He answers when he's addressed: an @mention, a DM, or a message that starts with his name.
 If his name only comes up in passing, he sometimes answers. Ask him for an "oblique strategy"
 and one will turn up in the haiku.
+
+## For Mike: writing for Roshi
+
+Three files in `data/` decide what Roshi says when he's addressed:
+
+- **`haiku.txt`**: your haiku, one per line, with ` / ` between the three lines:
+
+      old pond / a frog jumps in / sound of water
+
+  Each one is used exactly as you write it: capitals, punctuation, syllable count. If one
+  doesn't scan 5-7-5 by the dictionary, the log just notes it. Blank lines and lines
+  starting with `#` are ignored.
+- **`replies.txt`**: one-line replies, one per line, in Spud's spirit.
+- **`mix.yml`**: how often each kind comes up. Starting point: generated haiku 50, your
+  haiku 30, one-liners 20. The weights are relative, so change them freely. To add a new
+  pool, add a line such as `- {kind: lines, file: goodnight.txt, weight: 5}` and create the file.
+
+Haiku and replies are dealt like a shuffled deck: each one comes up once before any repeats.
+A file with nothing in it gives its share to the others. A mistake in any of these files
+never stops Roshi: the bad line is skipped and the log says which one.
+
+Before a deploy, check your changes:
+
+    python tools/check_pools.py
+
+It lists any line Roshi will skip, notes haiku that don't scan, and shows each source with
+its count and weight. Changes go live on the next deploy.
 
 ## How the haiku are made
 
