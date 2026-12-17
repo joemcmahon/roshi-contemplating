@@ -7,6 +7,7 @@ warning, and with nothing usable Roshi falls back to generated haiku only.
 from __future__ import annotations
 
 import logging
+import math
 import random
 from dataclasses import dataclass
 from pathlib import Path
@@ -57,7 +58,7 @@ class Mix:
 
 
 def _valid_weight(w) -> bool:
-    return isinstance(w, (int, float)) and not isinstance(w, bool) and w > 0
+    return isinstance(w, (int, float)) and not isinstance(w, bool) and math.isfinite(w) and w > 0
 
 
 def load_mix(path: Path, data_dir: Path, counter: SyllableCounter, rng: random.Random) -> Mix:
@@ -95,7 +96,11 @@ def load_mix(path: Path, data_dir: Path, counter: SyllableCounter, rng: random.R
             log.warning("%s: kind %s needs a file; skipped", where, kind)
             continue
         file = file.strip()
-        items = (load_haiku_file(data_dir / file, counter) if kind == "haiku"
-                 else load_lines_file(data_dir / file))
+        target = (data_dir / file).resolve()
+        if not target.is_relative_to(data_dir.resolve()):
+            log.warning("%s: file %r is outside the data folder; skipped", where, file)
+            continue
+        items = (load_haiku_file(target, counter) if kind == "haiku"
+                 else load_lines_file(target))
         sources.append(Source(kind, weight, file, Deck(items, rng)))
     return Mix(sources)

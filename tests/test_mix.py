@@ -130,3 +130,31 @@ def test_has_material():
     assert Source("generated", 1).has_material()
     assert not Source("lines", 1, "r.txt", Deck([], random.Random(0))).has_material()
     assert Source("lines", 1, "r.txt", Deck(["x"], random.Random(0))).has_material()
+
+
+@pytest.mark.parametrize("weight", [".inf", ".nan", "-.inf"])
+def test_non_finite_weight_skipped(tmp_path, caplog, weight):
+    """weight: .inf would make every pick raise, silencing Roshi."""
+    m = setup_dir(tmp_path, f"- {{kind: generated, weight: 50}}\n"
+                            f"- {{kind: lines, file: replies.txt, weight: {weight}}}\n", replies="noted.\n")
+    assert [s.kind for s in m.sources] == ["generated"]
+    assert len(warnings(caplog)) == 1
+    m.pick(random.Random(0))
+
+
+@pytest.mark.parametrize("file", ["../outside.txt", "/etc/hosts", "sub/../../outside.txt"])
+def test_file_outside_data_dir_skipped(tmp_path, caplog, file):
+    """A mix entry can't read files outside data/ (e.g. ../.env)."""
+    data = tmp_path / "data"
+    data.mkdir()
+    (tmp_path / "outside.txt").write_text("DISCORD_BOT_TOKEN=secret\n")
+    m = setup_dir(data, f"- {{kind: generated, weight: 50}}\n- {{kind: lines, file: '{file}', weight: 50}}\n")
+    assert [s.kind for s in m.sources] == ["generated"]
+    assert len(warnings(caplog)) == 1
+
+
+def test_file_in_subfolder_ok(tmp_path):
+    (tmp_path / "pools").mkdir()
+    (tmp_path / "pools" / "night.txt").write_text("nini\n")
+    m = setup_dir(tmp_path, "- {kind: lines, file: pools/night.txt, weight: 5}\n")
+    assert m.sources[0].deal() == "nini"
