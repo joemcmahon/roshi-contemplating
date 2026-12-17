@@ -36,6 +36,10 @@ Copy its token into `.env` as the value of `DISCORD_BOT_TOKEN` (see `.env.exampl
 `docker compose up --build` to launch him. Invite him to your Discord and he'll sit quietly
 in every channel until someone speaks to him.
 
+Logging defaults to INFO: startup, Roshi's replies and errors. Set `LOG_LEVEL=DEBUG` in `.env`
+only while debugging, because it logs every message Roshi can see. Docker keeps at most about
+30 MB of logs (`docker-compose.yml`).
+
 For development:
 
     python -m venv .venv
