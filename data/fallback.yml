@@ -1,0 +1,14 @@
+# Hand-written haiku Roshi uses when generation runs dry. Each must scan 5-7-5
+# (load_fallbacks checks them at startup).
+- ["the temple bell fades", "into the synthesizer", "who is listening?"]
+- ["frost on the needle", "the long tone holds the whole night", "the cedar listens"]
+- ["autumn moon rising", "somewhere a radio hums", "nobody hears it"]
+- ["an empty rice bowl", "the drone fills it to the brim", "and still it is full"]
+- ["static on the pond", "the old frog jumps in again", "the record skips back"]
+- ["cranes cross the full moon", "headphones on in the dark house", "both of us drifting"]
+- ["winter night stream plays", "one listener, one candle", "the snow keeps falling"]
+- ["the needle lifts off", "and in the silence after", "the whole song again"]
+- ["midnight in the mix", "a single sustained low note", "the cedars agree"]
+- ["spring rain on the roof", "the stream buffers for a while", "the rain keeps going"]
+- ["no signal, no noise", "just the moon on the dial", "turning very slow"]
+- ["summer heat, long tones", "the temple gong hums along", "ice melts in the cup"]
