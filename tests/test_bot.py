@@ -55,3 +55,25 @@ def test_strategy_request_uses_strategy(gen):
     for seed in range(5):
         out = call("Roshi, an oblique strategy?", gen, seed=seed).lower()
         assert any(t in out for t in texts), out
+
+
+def test_log_level_defaults_to_info(monkeypatch):
+    """Chat isn't logged in production: MSG lines are DEBUG, so the default must hide them."""
+    import logging
+    from bot import log_level
+    monkeypatch.delenv("LOG_LEVEL", raising=False)
+    assert log_level() == logging.INFO
+
+
+def test_log_level_from_env(monkeypatch):
+    import logging
+    from bot import log_level
+    monkeypatch.setenv("LOG_LEVEL", "debug")
+    assert log_level() == logging.DEBUG
+
+
+def test_log_level_rejects_nonsense(monkeypatch):
+    import logging
+    from bot import log_level
+    monkeypatch.setenv("LOG_LEVEL", "chatty")
+    assert log_level() == logging.INFO

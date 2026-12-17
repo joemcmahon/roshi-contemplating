@@ -19,6 +19,13 @@ DATA_DIR = Path(__file__).parent / "data"
 DEFAULT_NAME = "roshi"
 
 
+def log_level() -> int:
+    """LOG_LEVEL from the environment, default INFO. DEBUG also logs every chat message."""
+    name = os.getenv("LOG_LEVEL", "INFO").strip().upper()
+    level = logging.getLevelName(name)
+    return level if isinstance(level, int) else logging.INFO
+
+
 def respond(text: str, *, bot_name: str, at_mentioned: bool, is_dm: bool, author_is_bot: bool,
             generator: HaikuGenerator, rng: random.Random) -> str | None:
     """The haiku to send in reply to a message, or None to stay silent."""
@@ -75,7 +82,7 @@ def main():
     if not token:
         print("Error: DISCORD_BOT_TOKEN not set in .env")
         raise SystemExit(1)
-    logging.basicConfig(level=logging.DEBUG, format="%(asctime)s %(levelname)-8s %(name)s %(message)s")
+    logging.basicConfig(level=log_level(), format="%(asctime)s %(levelname)-8s %(name)s %(message)s")
     generator = build_default(DATA_DIR)  # a bad lexicon fails here, not mid-chat
     client.run(token)
 
