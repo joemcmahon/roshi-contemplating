@@ -20,6 +20,7 @@ import yaml
 
 from haiku.lexicon import Lexicon
 from haiku.syllables import UnknownWordError
+from haiku.themes import STOPWORDS, tokenize
 
 SLOTS = ("noun", "verb", "ing", "adj", "place", "fragment")
 # Fill order: subjects and other nouns first, verbs next, then slots that depend on them.
@@ -60,6 +61,12 @@ class _Parsed:
     slots: tuple[str, ...]  # slot names in text order
     order: tuple[int, ...]  # slot indexes in fill order
     literal_text: str
+
+
+@lru_cache(maxsize=None)
+def _words(text: str) -> frozenset[str]:
+    """Content words of a rendered piece, for the no-repeat-within-a-line rule."""
+    return frozenset(t for t in tokenize(text) if t not in STOPWORDS)
 
 
 @lru_cache(maxsize=None)
@@ -190,6 +197,7 @@ def fill_line(shape: Shape, target: int, lex: Lexicon, rng: random.Random, *,
         rest_max[k] = rest_max[k + 1] + hi
     chosen: dict[int, _Cand] = {}
     used: set[str] = set()
+    words: set[str] = set(_words(ctx.p.literal_text))  # no content word twice in a line
     nodes = 0
 
     def search(k: int, syl: int) -> bool:
@@ -203,16 +211,21 @@ def fill_line(shape: Shape, target: int, lex: Lexicon, rng: random.Random, *,
                 return False
             if c.key and (c.key in exclude or c.key in used):
                 continue
+            cw = _words(c.text)
+            if cw & words:
+                continue
             s = syl + c.syl
             if s + rest_min[k + 1] > target or s + rest_max[k + 1] < target:
                 continue
             chosen[i] = c
             if c.key:
                 used.add(c.key)
+            words.update(cw)
             if search(k + 1, s):
                 return True
             del chosen[i]
             used.discard(c.key)
+            words.difference_update(cw)
         return False
 
     if not search(0, ctx.literal_syl):

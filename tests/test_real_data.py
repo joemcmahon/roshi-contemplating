@@ -110,3 +110,38 @@ def test_no_noun_acts_its_own_name(gen):
             if {v.sg, v.pl} & names:
                 clashes.append(f"{n.sg} / {a}")
     assert not clashes, clashes
+
+
+REVIEW_MESSAGES = ["", "good night everyone", "Roshi, what is silence?", "<@123>",
+                   "thanks for the stream", "an oblique strategy please",
+                   "winter rain on the water", "おやすみ"]
+
+
+def _content_tokens(line):
+    from haiku.themes import STOPWORDS, tokenize
+    return [t for t in tokenize(line) if t not in STOPWORDS]
+
+
+def test_no_word_repeated_within_a_line():
+    """'sine wave on the wave', 'dark tea in the dark': the spec's anti-goal."""
+    g = build_default(DATA, random.Random(11))
+    bad = []
+    for i in range(3000):
+        for line in g.compose(REVIEW_MESSAGES[i % len(REVIEW_MESSAGES)]).lines:
+            toks = _content_tokens(line)
+            if len(toks) != len(set(toks)):
+                bad.append(line)
+    assert not bad, bad[:10]
+
+
+def test_fragment_punctuation_does_not_collide():
+    """'courage!, like the bowl', 'who is it for?: the crane drifts'."""
+    import re
+    g = build_default(DATA, random.Random(3))
+    clash = re.compile(r"[!?:;)][,:;]")
+    bad = set()
+    for i in range(1500):
+        for line in g.compose("an oblique strategy", want_strategy=True).lines:
+            if clash.search(line):
+                bad.add(line)
+    assert not bad, sorted(bad)[:10]

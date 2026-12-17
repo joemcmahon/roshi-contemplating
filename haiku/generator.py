@@ -25,6 +25,11 @@ SHAPE_TRIES = 6  # shapes tried per line within one attempt
 
 TARGETS = (5, 7, 5)
 
+# A fragment that ends in, or holds, its own punctuation ("courage!", "bridges: build, burn")
+# only goes into shapes where nothing but a space follows {fragment}.
+_FRAGMENT_PUNCT = re.compile(r"[!?:;()]")
+_BARE_AFTER_FRAGMENT = re.compile(r"\{fragment\}(?:\s|$)")
+
 
 @dataclass(frozen=True)
 class Haiku:
@@ -126,7 +131,11 @@ class HaikuGenerator:
         for pos in range(3):
             if lines[pos] is not None:
                 continue
-            shapes = self.fragment_shapes if pos == frag_pos else self.plain_shapes
+            shapes = self.plain_shapes
+            if pos == frag_pos:
+                shapes = self.fragment_shapes
+                if _FRAGMENT_PUNCT.search(fragment[0]):
+                    shapes = [s for s in shapes if _BARE_AFTER_FRAGMENT.search(s.pattern)]
             line = None
             for shape in self._shape_order(shapes)[:SHAPE_TRIES]:
                 line = fill_line(shape, TARGETS[pos], self.lex, rng, bias=bias,
