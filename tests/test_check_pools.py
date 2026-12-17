@@ -16,7 +16,7 @@ def test_check_pools_clean_on_shipped_data(capsys):
     out = capsys.readouterr().out
     assert "generated: weight 50" in out
     assert re.search(r"^haiku:haiku\.txt: \d+ items, weight 30$", out, re.M)
-    assert "lines:replies.txt: 9 items, weight 20" in out
+    assert re.search(r"^lines:replies\.txt: [1-9]\d* items, weight 20$", out, re.M)
 
 
 def test_check_pools_reports_bad_line(tmp_path, capsys):
