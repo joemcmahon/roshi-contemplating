@@ -1,32 +1,49 @@
-# Spud's personality module
+# Roshi
 
-Our robot DJ at RadioSpiral has gone through a number of implementations, but he's always been himself:
-a somewhat snarky and flippant little bot, who tends to pipe up when he's mentioned (or spoken to!), and
-who has a fascination with Brian Eno's Oblique Strategies.
+Roshi is a Zen master who lives in RadioSpiral's Discord. He replies only in haiku: exactly
+5-7-5 syllables, every time. His images come from two worlds side by side: classical Zen
+(moon, frost, crane, cedar, temple bell, empty bowl, the seasons) and RadioSpiral's own
+(drone, static, long tones, the needle, the night stream, headphones, listeners in the dark).
+Brian Eno's Oblique Strategies are part of his vocabulary.
 
-This repository implements a Discord bot that uses presence intent to lurk in all the channels, and
-message intent to watch the text go by and chime in when someone mentions him or "oblique" or "strategies".
+He answers when he's addressed: an @mention, a DM, or a message that starts with his name.
+If his name only comes up in passing, he sometimes answers. Ask him for an "oblique strategy"
+and one will turn up in the haiku.
 
-This version of Spud keeps his responses in YAML files, making it easy to expand his vocabulary. His self-recognition
-is hard-coded but there's no reason that couldn't be moved to his .env at a later date to make other lurker bots.
+## How the haiku are made
 
-# Running Spud
+No LLM is involved. Words live in YAML (`data/lexicon/*.yml`), with their forms, theme tags,
+and what each noun can do. Line shapes (`data/shapes.yml`) are slot patterns such as
+`the {noun} {verb} {place}`, and the generator fills each line to exactly 5 or 7 syllables,
+counted with the CMU Pronouncing Dictionary (`data/overrides.yml` covers words it lacks).
+Words in a message nudge the haiku toward matching themes, and recent lines are not reused.
 
-Pretty easy! Create a .env with a Discord bot token. The bot should have
+To see how large the space of possible haiku is:
+
+    python tools/space.py
+
+To add words, edit the YAML and run the tests: a word with no known syllable count fails
+loudly at load time, so add it to `data/overrides.yml` with the count you'd say aloud.
+
+# Running Roshi
+
+Create a Discord bot. It should have
  - Public bot
  - Presence intent
  - Message content intent
 
-And that's it. Create your bot token with those set and you're good to go. Copy that to .env as the value of
-BOT_TOKEN, and do `docker compose up --build` to launch him.
+Copy its token into `.env` as the value of `DISCORD_BOT_TOKEN` (see `.env.example`), and do
+`docker compose up --build` to launch him. Invite him to your Discord and he'll sit quietly
+in every channel until someone speaks to him.
 
-Once he's up, invite him to your Discord, and he'll be everywhere, listening for his trigger keywords.
+For development:
 
-# Possible enhancements
+    python -m venv .venv
+    .venv/bin/python -m pip install -r requirements-dev.txt
+    .venv/bin/python -m pytest -q
 
-This is a good skeleton for any bot you'd like to have looking to be helpful behind the scenes, since he sees all and knows all.
-He has the advantage that every user can address him, but also the disadvantage that every user can ask him to do things. I
-recommend that you keep him limited to minor things, like weather lookups or the like. You probably shouldn't, for instance,
-hook him up to an LLM and allow arbitrary queries.
+# A word of advice
 
-Have fun!
+A bot like this sees every message, and every user can address him. Keep what he does
+small and predictable. You probably shouldn't, for instance, hook him up to an LLM and
+allow arbitrary queries.

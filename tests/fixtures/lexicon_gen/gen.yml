@@ -1,0 +1,44 @@
+kinds:
+  bird: {acts: [calls, drifts]}
+  signal: {acts: [hums, fades]}
+nouns:
+  - {sg: crane, pl: cranes, tags: [water, autumn], world: zen, kinds: [bird], acts: [wades]}
+  - {sg: heron, pl: herons, tags: [water, stillness], world: zen, kinds: [bird], acts: [wades]}
+  - {sg: frost, pl: null, tags: [winter, stillness], world: zen, acts: [falls, rests]}
+  - {sg: moon, pl: moons, tags: [night], world: zen, acts: [rises, drifts]}
+  - {sg: cedar, pl: cedars, tags: [stillness], world: zen, acts: [sways, rests]}
+  - {sg: temple bell, pl: temple bells, tags: [sound, beginning], world: zen, acts: [rings, fades]}
+  - {sg: needle, pl: needles, tags: [sound, beginning], world: radio, acts: [drifts, falls]}
+  - {sg: drone, pl: drones, tags: [music, sound], world: radio, kinds: [signal]}
+  - {sg: static, pl: null, tags: [sound, night], world: radio, kinds: [signal]}
+  - {sg: listener, pl: listeners, tags: [night, music], world: radio, acts: [waits, rests]}
+  - {sg: night stream, pl: night streams, tags: [night, music], world: radio, kinds: [signal], acts: [drifts]}
+verbs:
+  - {sg: drifts, pl: drift, ing: drifting, tags: [stillness], world: any, places: [aquatic, aerial]}
+  - {sg: wades, pl: wade, ing: wading, tags: [water], world: zen, places: [aquatic]}
+  - {sg: calls, pl: call, ing: calling, tags: [sound], world: any, places: [aerial]}
+  - {sg: hums, pl: hum, ing: humming, tags: [sound, music], world: radio, places: [aerial, ground]}
+  - {sg: fades, pl: fade, ing: fading, tags: [night], world: any, places: [aerial]}
+  - {sg: falls, pl: fall, ing: falling, tags: [winter], world: any, places: [ground, aquatic]}
+  - {sg: rises, pl: rise, ing: rising, tags: [beginning], world: any, places: [aerial]}
+  - {sg: sways, pl: sway, ing: swaying, tags: [stillness], world: zen, places: [aerial]}
+  - {sg: rings, pl: ring, ing: ringing, tags: [sound], world: any, places: [aerial, ground]}
+  - {sg: rests, pl: rest, ing: resting, tags: [stillness], world: any, places: [ground, aquatic]}
+  - {sg: waits, pl: wait, ing: waiting, tags: [night], world: any, places: [ground]}
+adjectives:
+  - {word: autumn, tags: [autumn], world: zen}
+  - {word: winter, tags: [winter], world: zen}
+  - {word: quiet, tags: [stillness], world: any}
+  - {word: electric, tags: [music], world: radio}
+  - {word: distant, tags: [sound], world: any}
+  - {word: midnight, tags: [night], world: radio}
+places:
+  - {phrase: on the dark pond, class: aquatic, tags: [water, night], world: zen}
+  - {phrase: in the reeds, class: aquatic, tags: [water], world: zen}
+  - {phrase: over the cedars, class: aerial, tags: [stillness], world: zen}
+  - {phrase: under the moon, class: aerial, tags: [night], world: zen}
+  - {phrase: into the static, class: aerial, tags: [sound, night], world: radio}
+  - {phrase: across the airwaves, class: aerial, tags: [music], world: radio}
+  - {phrase: on the turntable, class: ground, tags: [music], world: radio}
+  - {phrase: by the temple gate, class: ground, tags: [stillness], world: zen}
+  - {phrase: beside the speaker, class: ground, tags: [sound], world: radio}

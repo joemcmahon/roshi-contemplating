@@ -1,0 +1,19 @@
+- {pattern: "the {noun} {verb}", number: sg, weight: 3}
+- {pattern: "{noun} {verb} {place}", number: pl, weight: 3}
+- {pattern: "the {noun} {verb} {place}", number: sg, weight: 3}
+- {pattern: "{adj} {noun}", number: sg, weight: 2}
+- {pattern: "{adj} {noun} {place}", number: sg, weight: 2}
+- {pattern: "{noun} on the {noun}", number: sg, weight: 2}
+- {pattern: "who is {ing}?", number: sg, weight: 1}
+- {pattern: "{ing} {place}", number: sg, weight: 2}
+- {pattern: "{fragment} {place}", number: sg, weight: 2}
+- {pattern: "{fragment}, {adj} {noun}", number: sg, weight: 2}
+- {pattern: "{noun} {ing}", number: pl, weight: 2}
+- {pattern: "the {adj} {noun}", number: sg, weight: 2}
+- {pattern: "{adj} {noun} {verb}", number: pl, weight: 2}
+- {pattern: "{noun} and {noun}", number: sg, weight: 1}
+- {pattern: "the {noun} is {ing}", number: sg, weight: 2}
+- {pattern: "{noun} {ing} {place}", number: pl, weight: 2}
+- {pattern: "{adj}, {adj}, {noun}", number: sg, weight: 1}
+- {pattern: "who hears the {noun}?", number: sg, weight: 1}
+- {pattern: "{ing}, {ing}", number: sg, weight: 1}

@@ -1,0 +1,95 @@
+# Classical Zen imagery: seasons, moon, frost, crane, cedar, temple bell, empty bowl.
+nouns:
+  - {sg: moon, pl: moons, tags: [night, light], world: zen, kinds: [light], acts: [drifts, hides, sleeps]}
+  - {sg: frost, pl: null, tags: [winter], world: zen, kinds: [weather], acts: [glows, rests]}
+  - {sg: crane, pl: cranes, tags: [water], world: zen, kinds: [bird], acts: [wades, bows]}
+  - {sg: heron, pl: herons, tags: [water, stillness], world: zen, kinds: [bird], acts: [wades]}
+  - {sg: cedar, pl: cedars, tags: [stillness], world: zen, kinds: [plant]}
+  - {sg: temple bell, pl: temple bells, tags: [sound], world: zen, kinds: [chime], acts: [tolls]}
+  - {sg: empty bowl, pl: empty bowls, tags: [emptiness], world: zen, kinds: [thing], acts: [waits]}
+  - {sg: bowl, pl: bowls, tags: [emptiness], world: zen, kinds: [thing]}
+  - {sg: pine, pl: pines, world: zen, kinds: [plant]}
+  - {sg: bamboo, pl: null, tags: [stillness], world: zen, kinds: [plant], acts: [knocks]}
+  - {sg: plum blossom, pl: plum blossoms, tags: [spring], world: zen, kinds: [plant], acts: [falls, drifts, opens]}
+  - {sg: cherry blossom, pl: cherry blossoms, tags: [spring], world: zen, kinds: [plant], acts: [falls, drifts, opens]}
+  - {sg: maple, pl: maples, tags: [autumn], world: zen, kinds: [plant], acts: [burns]}
+  - {sg: leaf, pl: leaves, tags: [autumn], world: zen, kinds: [plant], acts: [drifts, floats, falls, settles]}
+  - {sg: stone, pl: stones, tags: [stillness], world: zen, kinds: [thing]}
+  - {sg: moss, pl: null, tags: [stillness], world: zen, acts: [rests, waits, sleeps, gathers, deepens, softens]}
+  - {sg: snow, pl: null, tags: [winter], world: zen, kinds: [weather]}
+  - {sg: rain, pl: null, tags: [water], world: zen, kinds: [weather], acts: [drips, whispers, murmurs]}
+  - {sg: mist, pl: null, tags: [water], world: zen, kinds: [weather], acts: [rises]}
+  - {sg: fog, pl: null, tags: [silence], world: zen, kinds: [weather]}
+  - {sg: cloud, pl: clouds, tags: [wandering], world: zen, kinds: [weather], acts: [floats, wanders, darkens]}
+  - {sg: wind, pl: winds, tags: [wandering], world: zen, acts: [whispers, sighs, wanders, calls, returns, softens, rises, hushes, departs]}
+  - {sg: river, pl: rivers, tags: [water, wandering], world: zen, kinds: [water], acts: [wanders, sings]}
+  - {sg: pond, pl: ponds, tags: [water, stillness], world: zen, kinds: [water], acts: [waits, sleeps]}
+  - {sg: frog, pl: frogs, tags: [water, summer], world: zen, kinds: [creature], acts: [swims, sings, calls]}
+  - {sg: cicada, pl: cicadas, tags: [summer, sound], world: zen, kinds: [creature], acts: [sings, hums, calls, falls silent]}
+  - {sg: cricket, pl: crickets, tags: [autumn, night], world: zen, kinds: [creature], acts: [sings, calls, goes quiet]}
+  - {sg: moth, pl: moths, tags: [night], world: zen, kinds: [creature], acts: [flies, circles, flickers, hovers]}
+  - {sg: sparrow, pl: sparrows, tags: [morning], world: zen, kinds: [bird], acts: [nests]}
+  - {sg: crow, pl: crows, tags: [dark], world: zen, kinds: [bird]}
+  - {sg: swallow, pl: swallows, tags: [spring], world: zen, kinds: [bird], acts: [nests]}
+  - {sg: owl, pl: owls, tags: [night], world: zen, kinds: [bird]}
+  - {sg: monk, pl: monks, tags: [stillness], world: zen, kinds: [person], acts: [sweeps]}
+  - {sg: old monk, pl: old monks, world: zen, kinds: [person], acts: [sweeps]}
+  - {sg: teacup, pl: teacups, tags: [gratitude], world: zen, kinds: [thing], acts: [trembles]}
+  - {sg: tea, pl: null, tags: [gratitude, morning], world: zen, acts: [cools, waits, steams]}
+  - {sg: incense, pl: null, tags: [gratitude], world: zen, acts: [burns, drifts, rises, lingers, dissolves, smolders]}
+  - {sg: candle, pl: candles, tags: [light], world: zen, kinds: [light], acts: [burns, smolders, waits]}
+  - {sg: lantern, pl: lanterns, tags: [light, night], world: zen, kinds: [light], acts: [sways, floats]}
+  - {sg: gate, pl: gates, tags: [greeting], world: zen, kinds: [thing], acts: [opens, closes, creaks]}
+  - {sg: temple, pl: temples, tags: [stillness], world: zen, kinds: [thing], acts: [sleeps, listens]}
+  - {sg: mountain, pl: mountains, tags: [stillness], world: zen, kinds: [thing], acts: [listens, watches, dreams]}
+  - {sg: path, pl: paths, tags: [wandering], world: zen, kinds: [thing], acts: [wanders, bends, vanishes]}
+  - {sg: robe, pl: robes, world: zen, kinds: [thing], acts: [sways, trembles]}
+  - {sg: sandal, pl: sandals, tags: [wandering], world: zen, kinds: [thing]}
+  - {sg: brush, pl: brushes, world: zen, kinds: [thing], acts: [trembles, dances]}
+  - {sg: ink, pl: null, tags: [dark], world: zen, acts: [dries, settles, spreads, darkens]}
+  - {sg: scroll, pl: scrolls, world: zen, kinds: [thing], acts: [opens, unfolds]}
+  - {sg: gong, pl: gongs, tags: [sound, beginning], world: zen, kinds: [chime]}
+  - {sg: cushion, pl: cushions, tags: [stillness], world: zen, kinds: [thing]}
+  - {sg: willow, pl: willows, tags: [spring, water], world: zen, kinds: [plant]}
+  - {sg: lotus, pl: lotuses, tags: [summer, water], world: zen, kinds: [plant], acts: [floats, opens]}
+  - {sg: reed, pl: reeds, tags: [water], world: zen, kinds: [plant]}
+  - {sg: pebble, pl: pebbles, tags: [water], world: zen, kinds: [thing], acts: [sinks]}
+  - {sg: wave, pl: waves, tags: [water], world: zen, kinds: [water], acts: [returns, departs]}
+  - {sg: tide, pl: tides, tags: [water], world: zen, acts: [returns, rises, departs, waits, turns, sighs]}
+  - {sg: deer, pl: deer, tags: [autumn], world: zen, kinds: [creature], acts: [calls, bows]}
+  - {sg: fox, pl: foxes, tags: [winter], world: zen, kinds: [creature]}
+  - {sg: snail, pl: snails, tags: [stillness], world: zen, kinds: [creature], acts: [climbs]}
+  - {sg: petal, pl: petals, tags: [spring], world: zen, acts: [falls, drifts, floats, settles, trembles, scatters, dissolves]}
+  - {sg: seed, pl: seeds, tags: [beginning], world: zen, acts: [sleeps, waits, dreams, wakes, opens, scatters]}
+  - {sg: branch, pl: branches, tags: [winter], world: zen, kinds: [plant]}
+  - {sg: persimmon, pl: persimmons, tags: [autumn], world: zen, acts: [glows, ripens, falls, waits]}
+  - {sg: chrysanthemum, pl: chrysanthemums, tags: [autumn], world: zen, kinds: [plant]}
+  - {sg: straw hat, pl: straw hats, tags: [summer, wandering], world: zen, kinds: [thing], acts: [drifts, floats]}
+  - {sg: hermit, pl: hermits, tags: [emptiness, stillness], world: zen, kinds: [person]}
+  - {sg: pilgrim, pl: pilgrims, tags: [wandering], world: zen, kinds: [person]}
+  - {sg: star, pl: stars, tags: [night, light], world: zen, kinds: [light]}
+  - {sg: dawn, pl: null, tags: [morning, beginning, light], world: zen, acts: [arrives, unfolds, brightens, rises, returns, opens]}
+  - {sg: dusk, pl: null, tags: [ending, dark], world: zen, acts: [arrives, settles, deepens, lingers, gathers, falls]}
+  - {sg: shadow, pl: shadows, tags: [dark], world: zen, acts: [lingers, wanders, hides, deepens, waits, dances, trembles]}
+  - {sg: ember, pl: embers, tags: [light, ending], world: zen, kinds: [light], acts: [smolders]}
+  - {sg: smoke, pl: null, tags: [emptiness], world: zen, kinds: [weather], acts: [rises]}
+  - {sg: dew, pl: null, tags: [morning, water], world: zen, acts: [glows, shimmers, settles, gathers, vanishes, drips]}
+  - {sg: icicle, pl: icicles, tags: [winter], world: zen, acts: [drips, melts, shimmers, glows, waits]}
+  - {sg: lake, pl: lakes, tags: [water, stillness], world: zen, kinds: [water]}
+  - {sg: well, pl: wells, tags: [water, emptiness], world: zen, kinds: [thing], acts: [deepens, echoes]}
+  - {sg: bridge, pl: bridges, world: zen, kinds: [thing], acts: [trembles, sways, bends]}
+  - {sg: broom, pl: brooms, world: zen, kinds: [thing], acts: [sweeps]}
+  - {sg: garden, pl: gardens, tags: [stillness], world: zen, kinds: [thing], acts: [sleeps, wakes, waits]}
+  - {sg: koi, pl: koi, tags: [water], world: zen, kinds: [creature], acts: [circles, glides, rises]}
+
+adjectives:
+  - {word: spring, tags: [spring], world: zen}
+  - {word: summer, tags: [summer], world: zen}
+  - {word: autumn, tags: [autumn], world: zen}
+  - {word: winter, tags: [winter], world: zen}
+  - {word: frozen, tags: [winter], world: zen}
+  - {word: misty, tags: [water], world: zen}
+  - {word: ancient, world: zen}
+  - {word: moonlit, tags: [night, light], world: zen}
+  - {word: snowy, tags: [winter], world: zen}
+  - {word: mossy, tags: [stillness], world: zen}

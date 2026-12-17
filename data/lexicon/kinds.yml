@@ -1,0 +1,68 @@
+# Kinds: groups of nouns that share what they can do (acts are verb keys).
+# Adjectives that belong to neither world live here too.
+kinds:
+  bird: {acts: [calls, drifts, circles, flies, glides, sings, departs, returns, sleeps, waits, rests, hides, wanders, watches]}
+  water: {acts: [flows, ripples, shimmers, freezes, thaws, murmurs, sparkles, deepens, drifts, rests, settles, swells, cools, trembles]}
+  weather: {acts: [falls, drifts, melts, settles, gathers, scatters, softens, lingers, vanishes, dissolves, hovers, hushes, swells]}
+  light: {acts: [glows, shines, flickers, fades, brightens, softens, lingers, trembles, shimmers, rises, returns, wanders, dissolves]}
+  plant: {acts: [sways, blooms, bends, trembles, sleeps, waits, scatters, shivers, sighs, whispers, dreams, rests, falls]}
+  chime: {acts: [rings, hums, echoes, fades, lingers, trembles, swells, softens, repeats, returns, chimes, goes quiet, falls silent]}
+  signal: {acts: [hums, fades, crackles, hisses, pulses, loops, drifts, flickers, wanders, repeats, returns, dissolves, arrives, swells, signs off, goes quiet, whispers, deepens]}
+  thing: {acts: [rests, waits, sits, cools, settles, sleeps, remembers, gathers dust, turns, empties, glows]}
+  creature: {acts: [sleeps, waits, wanders, listens, hides, dreams, breathes, watches, returns, departs, arrives, yawns, swims, shivers]}
+  person: {acts: [listens, bows, sits, walks, sleeps, dreams, waits, breathes, smiles, nods, yawns, wanders, returns, departs, arrives, forgets, remembers, kneels, waves, gives thanks, says goodbye, tunes in, wakes, dances, sings, goes quiet, falls silent, sighs, watches]}
+
+adjectives:
+  - {word: quiet, tags: [stillness]}
+  - {word: distant, tags: [wandering]}
+  - {word: silent, tags: [silence]}
+  - {word: empty, tags: [emptiness]}
+  - {word: hollow, tags: [emptiness]}
+  - {word: still, tags: [stillness]}
+  - {word: cold, tags: [winter]}
+  - {word: dark, tags: [dark]}
+  - {word: pale, tags: [light]}
+  - {word: bright, tags: [light]}
+  - {word: golden, tags: [light, autumn]}
+  - {word: silver, tags: [light, night]}
+  - {word: old}
+  - {word: gentle, tags: [stillness]}
+  - {word: slow, tags: [stillness]}
+  - {word: soft}
+  - {word: low, tags: [sound]}
+  - {word: deep, tags: [dark]}
+  - {word: long}
+  - {word: small}
+  - {word: lonely, tags: [emptiness]}
+  - {word: sleepy, tags: [night]}
+  - {word: drowsy, tags: [night]}
+  - {word: wet, tags: [water]}
+  - {word: warm, tags: [summer]}
+  - {word: endless}
+  - {word: blue}
+  - {word: gray}
+  - {word: white, tags: [winter]}
+  - {word: faint, tags: [silence]}
+  - {word: broken}
+  - {word: patient, tags: [stillness]}
+  - {word: nameless, tags: [emptiness]}
+  - {word: wordless, tags: [silence]}
+  - {word: open, tags: [beginning]}
+  - {word: final, tags: [ending]}
+  - {word: last, tags: [ending, farewell]}
+  - {word: first, tags: [beginning]}
+  - {word: early, tags: [morning]}
+  - {word: new, tags: [beginning, spring]}
+  - {word: grateful, tags: [gratitude]}
+  - {word: humble, tags: [gratitude]}
+  - {word: welcome, tags: [greeting]}
+  - {word: parting, tags: [farewell]}
+  - {word: restless, tags: [wandering]}
+  - {word: tiny}
+  - {word: vast, tags: [emptiness]}
+  - {word: bare, tags: [winter, emptiness]}
+  - {word: clear, tags: [light]}
+  - {word: lonesome, tags: [farewell]}
+  - {word: shadowed, tags: [dark]}
+  - {word: rainy, tags: [water]}
+  - {word: dusty}

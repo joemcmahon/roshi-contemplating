@@ -1,0 +1,17 @@
+kinds:
+  bird: {acts: [calls, drifts]}
+nouns:
+  - {sg: crane, pl: cranes, tags: [water, autumn], world: zen, kinds: [bird], acts: [wades]}
+  - {sg: frost, pl: null, tags: [winter, stillness], world: zen, acts: [drifts]}
+  - {sg: needle, pl: needles, tags: [sound, beginning], world: radio, acts: [drifts, calls]}
+verbs:
+  - {sg: drifts, pl: drift, ing: drifting, tags: [stillness], world: any, places: [aquatic, aerial]}
+  - {sg: wades, pl: wade, ing: wading, tags: [water], world: zen, places: [aquatic]}
+  - {sg: calls, pl: call, ing: calling, tags: [sound], world: any, places: [aerial]}
+adjectives:
+  - {word: autumn, tags: [autumn], world: zen}
+  - {word: electric, tags: [music], world: radio}
+places:
+  - {phrase: on the dark pond, class: aquatic, tags: [water, night], world: zen}
+  - {phrase: over the cedars, class: aerial, tags: [stillness], world: zen}
+  - {phrase: into the static, class: aerial, tags: [sound, night], world: radio}
