@@ -77,3 +77,52 @@ def test_log_level_rejects_nonsense(monkeypatch):
     from bot import log_level
     monkeypatch.setenv("LOG_LEVEL", "chatty")
     assert log_level() == logging.INFO
+
+
+# -- reply mix ------------------------------------------------------------------
+
+def call_mix(text, gen, mix, seed=0):
+    return respond(text, bot_name="roshi", at_mentioned=False, is_dm=False, author_is_bot=False,
+                   generator=gen, rng=random.Random(seed), mix=mix)
+
+
+def lines_mix(*items):
+    from haiku.mix import Mix, Source
+    from haiku.pools import Deck
+    return Mix([Source("lines", 1, "replies.txt", Deck(list(items), random.Random(0)))])
+
+
+def test_mix_lines_source_reply(gen):
+    assert call_mix("Roshi, hello", gen, lines_mix("noted.")) == "noted."
+
+
+def test_mix_haiku_source_reply(gen):
+    from haiku.mix import Mix, Source
+    from haiku.pools import Deck
+    mix = Mix([Source("haiku", 1, "haiku.txt", Deck([("a", "b", "c")], random.Random(0)))])
+    assert call_mix("Roshi, hello", gen, mix) == "a\nb\nc"
+
+
+def test_strategy_request_ignores_mix(gen):
+    texts = [s.text.lower() for s in gen.book.all()]
+    for seed in range(5):
+        out = call_mix("Roshi, an oblique strategy?", gen, lines_mix("noted."), seed=seed)
+        assert out != "noted."
+        assert any(t in out.lower() for t in texts), out
+
+
+def test_mix_not_consulted_when_ignored(gen):
+    assert call_mix("hello all", gen, lines_mix("noted.")) is None
+
+
+def test_respond_logs_source_label(gen, caplog):
+    import logging
+    with caplog.at_level(logging.INFO, logger="roshi"):
+        call_mix("Roshi, hello", gen, lines_mix("noted."))
+    assert any("RESPOND [lines:replies.txt]" in r.getMessage() for r in caplog.records)
+
+
+def test_mentions_never_ping():
+    from bot import SEND_MENTIONS
+    assert not (SEND_MENTIONS.everyone or SEND_MENTIONS.users or SEND_MENTIONS.roles
+                or SEND_MENTIONS.replied_user)
