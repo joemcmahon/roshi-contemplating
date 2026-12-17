@@ -1,0 +1,11 @@
+# Mike's haiku for Roshi.
+#
+# One haiku per line, with " / " between its three lines:
+#   old pond / a frog jumps in / sound of water
+#
+# Write it exactly as you want it to appear: capitals, punctuation, all of it.
+# Syllables are your call. Roshi uses every haiku as written; if one doesn't
+# scan 5-7-5 by the dictionary, the log just notes it.
+# Blank lines and lines starting with # are ignored.
+# Check your changes with:  python tools/check_pools.py
+# They go live on the next deploy.
