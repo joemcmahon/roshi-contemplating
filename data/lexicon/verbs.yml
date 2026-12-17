@@ -1,0 +1,125 @@
+# Verbs: sg (third person singular, also the key), pl (base form), ing.
+# places: the place classes (see places.yml) this verb can be followed by.
+verbs:
+  - {sg: drifts, pl: drift, ing: drifting, tags: [stillness, wandering], places: [aerial, aquatic]}
+  - {sg: wades, pl: wade, ing: wading, tags: [water], world: zen, places: [aquatic]}
+  - {sg: calls, pl: call, ing: calling, tags: [sound, greeting], places: [aerial]}
+  - {sg: hums, pl: hum, ing: humming, tags: [sound, music], places: [aerial, ground]}
+  - {sg: fades, pl: fade, ing: fading, tags: [ending], places: [aerial]}
+  - {sg: falls, pl: fall, ing: falling, tags: [autumn], places: [ground, aquatic]}
+  - {sg: rises, pl: rise, ing: rising, tags: [beginning, morning], places: [aerial]}
+  - {sg: sways, pl: sway, ing: swaying, tags: [stillness], places: [aerial]}
+  - {sg: rings, pl: ring, ing: ringing, tags: [sound], places: [aerial, ground]}
+  - {sg: rests, pl: rest, ing: resting, tags: [stillness], places: [ground, aquatic]}
+  - {sg: waits, pl: wait, ing: waiting, places: [ground]}
+  - {sg: glows, pl: glow, ing: glowing, tags: [light], places: [aerial, ground]}
+  - {sg: shines, pl: shine, ing: shining, tags: [light], places: [aerial]}
+  - {sg: flickers, pl: flicker, ing: flickering, tags: [light], places: [aerial, ground]}
+  - {sg: trembles, pl: tremble, ing: trembling, places: [aerial, ground, aquatic]}
+  - {sg: settles, pl: settle, ing: settling, tags: [stillness], places: [ground, aquatic]}
+  - {sg: sleeps, pl: sleep, ing: sleeping, tags: [night], places: [ground]}
+  - {sg: dreams, pl: dream, ing: dreaming, tags: [night], places: [ground, aerial]}
+  - {sg: wanders, pl: wander, ing: wandering, tags: [wandering], places: [ground, aerial]}
+  - {sg: turns, pl: turn, ing: turning, places: [ground]}
+  - {sg: spins, pl: spin, ing: spinning, tags: [music], world: radio, places: [ground]}
+  - {sg: circles, pl: circle, ing: circling, tags: [wandering], places: [aerial]}
+  - {sg: floats, pl: float, ing: floating, tags: [stillness], places: [aerial, aquatic]}
+  - {sg: sinks, pl: sink, ing: sinking, tags: [ending], places: [aquatic]}
+  - {sg: melts, pl: melt, ing: melting, tags: [spring], places: [ground, aquatic]}
+  - {sg: drips, pl: drip, ing: dripping, tags: [water], places: [ground, aquatic]}
+  - {sg: whispers, pl: whisper, ing: whispering, tags: [sound], places: [aerial]}
+  - {sg: sings, pl: sing, ing: singing, tags: [music], places: [aerial, ground]}
+  - {sg: echoes, pl: echo, ing: echoing, tags: [sound], places: [aerial]}
+  - {sg: listens, pl: listen, ing: listening, tags: [sound], places: [ground]}
+  - {sg: breathes, pl: breathe, ing: breathing, tags: [stillness], places: [ground, aerial]}
+  - {sg: opens, pl: open, ing: opening, tags: [beginning], places: [ground]}
+  - {sg: closes, pl: close, ing: closing, tags: [ending], places: [ground]}
+  - {sg: returns, pl: return, ing: returning, tags: [beginning], places: [aerial, ground]}
+  - {sg: departs, pl: depart, ing: departing, tags: [farewell], places: [aerial, ground]}
+  - {sg: arrives, pl: arrive, ing: arriving, tags: [greeting], places: [ground]}
+  - {sg: lingers, pl: linger, ing: lingering, tags: [ending], places: [aerial, ground]}
+  - {sg: vanishes, pl: vanish, ing: vanishing, tags: [farewell, emptiness], places: [aerial]}
+  - {sg: blooms, pl: bloom, ing: blooming, tags: [spring], world: zen, places: [ground]}
+  - {sg: scatters, pl: scatter, ing: scattering, tags: [autumn], places: [aerial, ground]}
+  - {sg: gathers, pl: gather, ing: gathering, places: [ground]}
+  - {sg: shivers, pl: shiver, ing: shivering, tags: [winter], places: [ground, aerial]}
+  - {sg: hides, pl: hide, ing: hiding, tags: [dark], places: [ground]}
+  - {sg: dissolves, pl: dissolve, ing: dissolving, tags: [emptiness], places: [aerial, aquatic]}
+  - {sg: ripples, pl: ripple, ing: rippling, tags: [water], places: [aquatic]}
+  - {sg: flows, pl: flow, ing: flowing, tags: [water], places: [aquatic]}
+  - {sg: glides, pl: glide, ing: gliding, places: [aerial, aquatic]}
+  - {sg: hovers, pl: hover, ing: hovering, places: [aerial]}
+  - {sg: crackles, pl: crackle, ing: crackling, tags: [sound], world: radio, places: [aerial]}
+  - {sg: murmurs, pl: murmur, ing: murmuring, tags: [sound], places: [aerial, aquatic]}
+  - {sg: hisses, pl: hiss, ing: hissing, tags: [sound], world: radio, places: [aerial]}
+  - {sg: pulses, pl: pulse, ing: pulsing, tags: [music], world: radio, places: [aerial, ground]}
+  - {sg: loops, pl: loop, ing: looping, tags: [music], world: radio, places: [aerial]}
+  - {sg: repeats, pl: repeat, ing: repeating, tags: [music], places: [aerial]}
+  - {sg: unfolds, pl: unfold, ing: unfolding, tags: [beginning], places: [aerial, ground]}
+  - {sg: bows, pl: bow, ing: bowing, tags: [gratitude, greeting], world: zen, places: [ground]}
+  - {sg: sits, pl: sit, ing: sitting, tags: [stillness], places: [ground]}
+  - {sg: walks, pl: walk, ing: walking, tags: [wandering], places: [ground]}
+  - {sg: kneels, pl: kneel, ing: kneeling, tags: [gratitude], world: zen, places: [ground]}
+  - {sg: burns, pl: burn, ing: burning, tags: [light], places: [ground]}
+  - {sg: cools, pl: cool, ing: cooling, places: [ground, aquatic]}
+  - {sg: darkens, pl: darken, ing: darkening, tags: [dark], places: [aerial]}
+  - {sg: brightens, pl: brighten, ing: brightening, tags: [light, morning], places: [aerial]}
+  - {sg: shimmers, pl: shimmer, ing: shimmering, tags: [light], places: [aerial, aquatic]}
+  - {sg: sparkles, pl: sparkle, ing: sparkling, tags: [light, summer], places: [aquatic]}
+  - {sg: watches, pl: watch, ing: watching, places: [ground]}
+  - {sg: dances, pl: dance, ing: dancing, tags: [music], places: [aerial, ground]}
+  - {sg: swims, pl: swim, ing: swimming, tags: [water, summer], places: [aquatic]}
+  - {sg: flies, pl: fly, ing: flying, tags: [wandering], places: [aerial]}
+  - {sg: nests, pl: nest, ing: nesting, tags: [spring], world: zen, places: [ground]}
+  - {sg: softens, pl: soften, ing: softening, tags: [stillness], places: [aerial]}
+  - {sg: deepens, pl: deepen, ing: deepening, tags: [dark], places: [aerial, aquatic]}
+  - {sg: empties, pl: empty, ing: emptying, tags: [emptiness], places: [ground]}
+  - {sg: bends, pl: bend, ing: bending, places: [ground, aquatic]}
+  - {sg: thaws, pl: thaw, ing: thawing, tags: [spring], places: [ground, aquatic]}
+  - {sg: freezes, pl: freeze, ing: freezing, tags: [winter], places: [ground, aquatic]}
+  - {sg: chimes, pl: chime, ing: chiming, tags: [sound], places: [aerial]}
+  - {sg: tolls, pl: toll, ing: tolling, tags: [ending, sound], world: zen, places: [aerial]}
+  - {sg: sighs, pl: sigh, ing: sighing, places: [aerial]}
+  - {sg: smiles, pl: smile, ing: smiling, tags: [gratitude], places: [ground]}
+  - {sg: nods, pl: nod, ing: nodding, tags: [greeting], places: [ground]}
+  - {sg: yawns, pl: yawn, ing: yawning, tags: [night], places: [ground]}
+  - {sg: forgets, pl: forget, ing: forgetting, tags: [emptiness], places: [aerial]}
+  - {sg: remembers, pl: remember, ing: remembering, places: [ground]}
+  - {sg: swells, pl: swell, ing: swelling, tags: [music], places: [aerial, aquatic]}
+  - {sg: wakes, pl: wake, ing: waking, tags: [morning, beginning], places: [ground]}
+  - {sg: hushes, pl: hush, ing: hushing, tags: [silence], places: [aerial]}
+  - {sg: waves, pl: wave, ing: waving, tags: [greeting, farewell], places: [ground]}
+  - {sg: gives thanks, pl: give thanks, ing: giving thanks, tags: [gratitude], places: [ground]}
+  - {sg: says goodbye, pl: say goodbye, ing: saying goodbye, tags: [farewell], places: [ground]}
+  - {sg: goes quiet, pl: go quiet, ing: going quiet, tags: [silence], places: [aerial, ground]}
+  - {sg: falls silent, pl: fall silent, ing: falling silent, tags: [silence], places: [ground, aerial]}
+  - {sg: tunes in, pl: tune in, ing: tuning in, tags: [music, beginning], world: radio, places: [ground]}
+  - {sg: signs off, pl: sign off, ing: signing off, tags: [farewell, ending], world: radio, places: [aerial]}
+  - {sg: gathers dust, pl: gather dust, ing: gathering dust, places: [ground]}
+  - {sg: knocks, pl: knock, ing: knocking, tags: [sound, greeting], places: [ground]}
+  - {sg: steams, pl: steam, ing: steaming, tags: [morning], places: [ground]}
+  - {sg: smolders, pl: smolder, ing: smoldering, tags: [ending], places: [ground]}
+  - {sg: creaks, pl: creak, ing: creaking, tags: [sound], places: [ground]}
+  - {sg: dries, pl: dry, ing: drying, places: [ground]}
+  - {sg: spreads, pl: spread, ing: spreading, places: [ground, aquatic]}
+  - {sg: climbs, pl: climb, ing: climbing, tags: [wandering], places: [ground]}
+  - {sg: ripens, pl: ripen, ing: ripening, tags: [autumn], world: zen, places: [ground]}
+  - {sg: sweeps, pl: sweep, ing: sweeping, places: [ground]}
+  - {sg: sustains, pl: sustain, ing: sustaining, tags: [music, stillness], world: radio, places: [aerial]}
+  - {sg: skips, pl: skip, ing: skipping, tags: [music], world: radio, places: [ground]}
+  - {sg: trails, pl: trail, ing: trailing, tags: [ending], places: [aerial]}
+  - {sg: howls, pl: howl, ing: howling, tags: [sound], places: [aerial]}
+  - {sg: resolves, pl: resolve, ing: resolving, tags: [ending, music], places: [aerial]}
+  - {sg: slides, pl: slide, ing: sliding, places: [ground]}
+  - {sg: coils, pl: coil, ing: coiling, places: [ground]}
+  - {sg: ends, pl: end, ing: ending, tags: [ending], places: [aerial, ground]}
+  - {sg: begins, pl: begin, ing: beginning, tags: [beginning], places: [aerial, ground]}
+  - {sg: stutters, pl: stutter, ing: stuttering, tags: [music], world: radio, places: [aerial]}
+  - {sg: counts, pl: count, ing: counting, places: [ground]}
+  - {sg: ticks, pl: tick, ing: ticking, tags: [sound], places: [ground]}
+  - {sg: slows, pl: slow, ing: slowing, tags: [stillness], places: [ground, aerial]}
+  - {sg: fills, pl: fill, ing: filling, places: [ground]}
+  - {sg: scrolls, pl: scroll, ing: scrolling, world: radio, places: [ground]}
+  - {sg: laughs, pl: laugh, ing: laughing, places: [ground]}
+  - {sg: warms, pl: warm, ing: warming, tags: [summer], places: [ground]}
+  - {sg: quickens, pl: quicken, ing: quickening, tags: [beginning], places: [aerial, ground]}

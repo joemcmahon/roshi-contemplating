@@ -1,0 +1,97 @@
+# RadioSpiral: drone, static, long tone, needle, night stream, headphones, listeners in the dark.
+nouns:
+  - {sg: drone, pl: drones, tags: [music, sound], world: radio, kinds: [signal], acts: [sustains]}
+  - {sg: static, pl: null, tags: [sound, night], world: radio, kinds: [signal]}
+  - {sg: long tone, pl: long tones, tags: [music, stillness], world: radio, kinds: [chime], acts: [sustains]}
+  - {sg: needle, pl: needles, tags: [music, beginning], world: radio, acts: [drifts, falls, settles, waits, trembles, skips, returns]}
+  - {sg: night stream, pl: night streams, tags: [night, music], world: radio, kinds: [signal]}
+  - {sg: stream, pl: streams, tags: [music], world: radio, kinds: [signal], acts: [flows]}
+  - {sg: headphone, pl: headphones, tags: [sound], world: radio, kinds: [thing], acts: [hums, whispers]}
+  - {sg: listener, pl: listeners, tags: [night, sound], world: radio, kinds: [person]}
+  - {sg: night owl, pl: night owls, tags: [night], world: radio, kinds: [person]}
+  - {sg: insomniac, pl: insomniacs, tags: [night], world: radio, kinds: [person]}
+  - {sg: lurker, pl: lurkers, tags: [silence, dark], world: radio, kinds: [person]}
+  - {sg: host, pl: hosts, tags: [greeting], world: radio, kinds: [person], acts: [signs off]}
+  - {sg: signal, pl: signals, tags: [wandering], world: radio, kinds: [signal]}
+  - {sg: antenna, pl: antennas, tags: [sound], world: radio, kinds: [thing], acts: [listens, sways, trembles, hums]}
+  - {sg: speaker, pl: speakers, tags: [sound], world: radio, kinds: [thing], acts: [hums, trembles, breathes, goes quiet]}
+  - {sg: turntable, pl: turntables, tags: [music], world: radio, kinds: [thing], acts: [spins, hums]}
+  - {sg: cassette, pl: cassettes, tags: [music], world: radio, kinds: [thing], acts: [hisses, spins]}
+  - {sg: tape loop, pl: tape loops, tags: [music], world: radio, kinds: [signal], acts: [spins]}
+  - {sg: synth, pl: synths, tags: [music], world: radio, kinds: [signal], acts: [sings, breathes]}
+  - {sg: pad, pl: pads, tags: [music, stillness], world: radio, kinds: [signal], acts: [sustains]}
+  - {sg: oscillator, pl: oscillators, tags: [music, sound], world: radio, kinds: [signal], acts: [sings, sustains]}
+  - {sg: reverb, pl: null, tags: [sound], world: radio, acts: [lingers, fades, swells, blooms, deepens, dissolves, trails]}
+  - {sg: echo, pl: echoes, tags: [sound], world: radio, acts: [wanders, trails, fades, lingers, returns, repeats, softens, trembles, goes quiet]}
+  - {sg: feedback, pl: null, tags: [sound], world: radio, acts: [swells, howls, blooms, rises, trembles, hums]}
+  - {sg: hiss, pl: null, tags: [sound, silence], world: radio, acts: [lingers, fades, softens, drifts, settles, whispers]}
+  - {sg: crackle, pl: crackles, tags: [sound, autumn], world: radio, acts: [fades, drifts, lingers, returns, softens, settles, flickers]}
+  - {sg: hum, pl: null, tags: [sound], world: radio, acts: [lingers, fades, swells, settles, deepens, sustains, rises]}
+  - {sg: chord, pl: chords, tags: [music], world: radio, kinds: [chime], acts: [sustains, opens, unfolds, resolves]}
+  - {sg: note, pl: notes, tags: [music], world: radio, kinds: [chime], acts: [falls, sustains, wanders, resolves]}
+  - {sg: playlist, pl: playlists, tags: [music, wandering], world: radio, acts: [wanders, repeats, loops, waits, returns, unfolds]}
+  - {sg: record, pl: records, tags: [music], world: radio, kinds: [thing], acts: [spins, skips, crackles]}
+  - {sg: vinyl, pl: null, tags: [music], world: radio, kinds: [thing], acts: [spins, crackles, hisses]}
+  - {sg: groove, pl: grooves, tags: [music], world: radio, kinds: [thing], acts: [spins, deepens, loops]}
+  - {sg: transmitter, pl: transmitters, tags: [sound], world: radio, kinds: [thing], acts: [hums, glows, sleeps, pulses, listens]}
+  - {sg: receiver, pl: receivers, tags: [sound], world: radio, kinds: [thing], acts: [hums, glows, listens, crackles]}
+  - {sg: dial, pl: dials, tags: [wandering], world: radio, kinds: [thing], acts: [glows, turns, wanders, drifts]}
+  - {sg: frequency, pl: frequencies, tags: [sound], world: radio, kinds: [signal]}
+  - {sg: waveform, pl: waveforms, tags: [sound], world: radio, kinds: [signal]}
+  - {sg: sine wave, pl: sine waves, tags: [sound, stillness], world: radio, kinds: [signal], acts: [sustains]}
+  - {sg: carrier wave, pl: carrier waves, tags: [wandering], world: radio, kinds: [signal]}
+  - {sg: mixer, pl: mixers, tags: [music], world: radio, kinds: [thing], acts: [hums, glows]}
+  - {sg: fader, pl: faders, tags: [ending], world: radio, kinds: [thing], acts: [falls, rises, slides]}
+  - {sg: knob, pl: knobs, world: radio, kinds: [thing], acts: [turns, glows]}
+  - {sg: cable, pl: cables, world: radio, kinds: [thing], acts: [hums, coils, crackles]}
+  - {sg: microphone, pl: microphones, tags: [sound], world: radio, kinds: [thing], acts: [listens, waits, hums, goes quiet]}
+  - {sg: track, pl: tracks, tags: [music], world: radio, kinds: [signal], acts: [ends, unfolds, begins]}
+  - {sg: album, pl: albums, tags: [music], world: radio, kinds: [thing], acts: [spins, ends, begins, unfolds]}
+  - {sg: loop, pl: loops, tags: [music], world: radio, acts: [spins, repeats, returns, turns, hums, fades, drifts, deepens]}
+  - {sg: sample, pl: samples, tags: [music], world: radio, kinds: [signal], acts: [stutters]}
+  - {sg: sequencer, pl: sequencers, tags: [music], world: radio, kinds: [signal], acts: [stutters, counts, ticks]}
+  - {sg: bassline, pl: basslines, tags: [music], world: radio, kinds: [signal], acts: [walks, wanders]}
+  - {sg: pulse, pl: pulses, tags: [music], world: radio, acts: [ticks, slows, returns, fades, quickens, deepens, lingers]}
+  - {sg: beacon, pl: beacons, tags: [light, night], world: radio, kinds: [light], acts: [pulses, calls]}
+  - {sg: broadcast, pl: broadcasts, tags: [sound], world: radio, kinds: [signal], acts: [begins, ends, unfolds]}
+  - {sg: station, pl: stations, tags: [music], world: radio, kinds: [signal], acts: [sleeps, waits, wakes]}
+  - {sg: channel, pl: channels, tags: [sound], world: radio, kinds: [signal], acts: [opens, closes]}
+  - {sg: satellite, pl: satellites, tags: [wandering, night], world: radio, kinds: [light], acts: [circles, hums, listens, drifts]}
+  - {sg: radio, pl: radios, tags: [sound, music], world: radio, kinds: [thing], acts: [hums, crackles, sings, whispers, listens, goes quiet]}
+  - {sg: buffer, pl: buffers, tags: [emptiness], world: radio, kinds: [thing], acts: [fills, waits, stutters]}
+  - {sg: chat, pl: chats, tags: [greeting], world: radio, acts: [scrolls, waits, wakes, sleeps, goes quiet, falls silent, laughs, hums]}
+  - {sg: keyboard, pl: keyboards, tags: [music], world: radio, kinds: [thing], acts: [sings, ticks]}
+  - {sg: patch cable, pl: patch cables, tags: [music], world: radio, kinds: [thing], acts: [hums, coils]}
+  - {sg: red light, pl: red lights, tags: [light, beginning], world: radio, kinds: [light], acts: [pulses]}
+  - {sg: studio, pl: studios, tags: [music, stillness], world: radio, kinds: [thing], acts: [hums, listens, breathes, goes quiet]}
+  - {sg: white noise, pl: null, tags: [sound, emptiness], world: radio, kinds: [signal]}
+  - {sg: field recording, pl: field recordings, tags: [sound, wandering], world: radio, kinds: [signal], acts: [breathes, unfolds]}
+  - {sg: tape hiss, pl: null, tags: [sound, silence], world: radio, acts: [lingers, fades, softens, drifts, settles, whispers, hums]}
+  - {sg: reel, pl: reels, tags: [music], world: radio, kinds: [thing], acts: [spins, slows]}
+  - {sg: amplifier, pl: amplifiers, tags: [sound], world: radio, kinds: [thing], acts: [hums, glows, warms]}
+  - {sg: earbud, pl: earbuds, tags: [sound], world: radio, kinds: [thing], acts: [whispers, hums]}
+  - {sg: setlist, pl: setlists, tags: [music, beginning], world: radio, kinds: [thing], acts: [unfolds, ends, begins]}
+  - {sg: outro, pl: outros, tags: [ending, farewell], world: radio, kinds: [signal], acts: [ends, lingers, says goodbye]}
+  - {sg: intro, pl: intros, tags: [beginning, greeting], world: radio, kinds: [signal], acts: [begins, opens]}
+  - {sg: coffee, pl: null, tags: [morning], world: radio, acts: [cools, waits, steams, warms]}
+  - {sg: lamp, pl: lamps, tags: [light, night], world: radio, kinds: [light, thing]}
+  - {sg: window, pl: windows, tags: [light], world: radio, kinds: [thing], acts: [brightens, darkens, trembles]}
+  - {sg: modem, pl: modems, tags: [sound], world: radio, kinds: [signal], acts: [sings, sighs]}
+  - {sg: server, pl: servers, tags: [night], world: radio, kinds: [thing], acts: [hums, dreams, breathes, sleeps]}
+  - {sg: spiral, pl: spirals, tags: [wandering, music], world: radio, acts: [turns, spins, unfolds, returns, circles, deepens, wanders]}
+  - {sg: last song, pl: last songs, tags: [ending, farewell], world: radio, kinds: [signal], acts: [ends, lingers]}
+  - {sg: first note, pl: first notes, tags: [beginning], world: radio, kinds: [chime], acts: [begins]}
+  - {sg: silence, pl: null, tags: [silence, emptiness], world: any, acts: [settles, lingers, deepens, waits, falls, gathers, listens, returns, unfolds, opens]}
+  - {sg: darkness, pl: null, tags: [dark, night], world: any, acts: [settles, deepens, listens, waits, gathers, falls, hums, softens, returns]}
+
+adjectives:
+  - {word: midnight, tags: [night], world: radio}
+  - {word: electric, tags: [music], world: radio}
+  - {word: analog, tags: [music], world: radio}
+  - {word: digital, world: radio}
+  - {word: ambient, tags: [music, stillness], world: radio}
+  - {word: sustained, tags: [music], world: radio}
+  - {word: warbling, tags: [sound], world: radio}
+  - {word: buffering, tags: [emptiness], world: radio}
+  - {word: unplugged, tags: [silence], world: radio}
+  - {word: muted, tags: [silence], world: radio}

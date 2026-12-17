@@ -1,0 +1,94 @@
+# Places: phrases that follow a verb. class says which verbs can take them
+# (aerial: in the air or sky; ground: on or by something; aquatic: in or on water).
+places:
+  # aerial, zen
+  - {phrase: under the moon, class: aerial, tags: [night], world: zen}
+  - {phrase: over the cedars, class: aerial, tags: [stillness], world: zen}
+  - {phrase: above the pines, class: aerial, world: zen}
+  - {phrase: through the mist, class: aerial, tags: [water], world: zen}
+  - {phrase: in the wind, class: aerial, tags: [wandering], world: zen}
+  - {phrase: past the clouds, class: aerial, tags: [wandering], world: zen}
+  - {phrase: over the hills, class: aerial, tags: [wandering], world: zen}
+  - {phrase: into the dawn, class: aerial, tags: [morning, beginning], world: zen}
+  - {phrase: through the fog, class: aerial, tags: [silence], world: zen}
+  - {phrase: between the stars, class: aerial, tags: [night], world: zen}
+  - {phrase: above the temple, class: aerial, tags: [stillness], world: zen}
+  - {phrase: beyond the mountain, class: aerial, tags: [wandering], world: zen}
+  - {phrase: in the autumn sky, class: aerial, tags: [autumn], world: zen}
+  - {phrase: through falling snow, class: aerial, tags: [winter], world: zen}
+  - {phrase: in the summer air, class: aerial, tags: [summer], world: zen}
+  - {phrase: among the blossoms, class: aerial, tags: [spring], world: zen}
+  # aerial, radio
+  - {phrase: into the static, class: aerial, tags: [sound, night], world: radio}
+  - {phrase: across the airwaves, class: aerial, tags: [music], world: radio}
+  - {phrase: through the static, class: aerial, tags: [sound], world: radio}
+  - {phrase: from the antenna, class: aerial, tags: [sound], world: radio}
+  - {phrase: in the feedback loop, class: aerial, tags: [music], world: radio}
+  - {phrase: between stations, class: aerial, tags: [wandering, emptiness], world: radio}
+  - {phrase: in the low end, class: aerial, tags: [music], world: radio}
+  - {phrase: on the long tone, class: aerial, tags: [music, stillness], world: radio}
+  - {phrase: in the reverb, class: aerial, tags: [sound], world: radio}
+  - {phrase: through the speakers, class: aerial, tags: [sound], world: radio}
+  - {phrase: in the night stream, class: aerial, tags: [night, music], world: radio}
+  - {phrase: out of the noise, class: aerial, tags: [sound], world: radio}
+  # aerial, any
+  - {phrase: into silence, class: aerial, tags: [silence]}
+  - {phrase: into the dark, class: aerial, tags: [dark, night]}
+  - {phrase: far away, class: aerial, tags: [wandering, farewell]}
+  - {phrase: overhead, class: aerial}
+  - {phrase: into nothing, class: aerial, tags: [emptiness]}
+  - {phrase: in the morning light, class: aerial, tags: [morning, light]}
+  # ground, zen
+  - {phrase: by the temple gate, class: ground, tags: [stillness, greeting], world: zen}
+  - {phrase: on the stone path, class: ground, tags: [wandering], world: zen}
+  - {phrase: in the garden, class: ground, tags: [stillness], world: zen}
+  - {phrase: on the moss, class: ground, tags: [stillness], world: zen}
+  - {phrase: at the gate, class: ground, tags: [greeting, farewell], world: zen}
+  - {phrase: in the snow, class: ground, tags: [winter], world: zen}
+  - {phrase: on the roof, class: ground, tags: [water], world: zen}
+  - {phrase: under the cedar, class: ground, tags: [stillness], world: zen}
+  - {phrase: on the cushion, class: ground, tags: [stillness], world: zen}
+  - {phrase: in the tea house, class: ground, tags: [gratitude], world: zen}
+  - {phrase: on the mountain path, class: ground, tags: [wandering], world: zen}
+  - {phrase: in the bamboo grove, class: ground, tags: [stillness], world: zen}
+  - {phrase: on the old bridge, class: ground, tags: [wandering], world: zen}
+  - {phrase: under the eaves, class: ground, tags: [water], world: zen}
+  - {phrase: among fallen leaves, class: ground, tags: [autumn], world: zen}
+  - {phrase: in the empty hall, class: ground, tags: [emptiness], world: zen}
+  - {phrase: by the incense, class: ground, tags: [gratitude], world: zen}
+  # ground, radio
+  - {phrase: on the turntable, class: ground, tags: [music], world: radio}
+  - {phrase: beside the speaker, class: ground, tags: [sound], world: radio}
+  - {phrase: on the mixing desk, class: ground, tags: [music], world: radio}
+  - {phrase: under the headphones, class: ground, tags: [sound], world: radio}
+  - {phrase: in the studio, class: ground, tags: [music], world: radio}
+  - {phrase: by the radio, class: ground, tags: [sound, night], world: radio}
+  - {phrase: at the microphone, class: ground, tags: [sound], world: radio}
+  - {phrase: in the archive, class: ground, tags: [ending], world: radio}
+  - {phrase: in the chat, class: ground, tags: [greeting], world: radio}
+  - {phrase: by the glowing dial, class: ground, tags: [light, night], world: radio}
+  - {phrase: in the record crate, class: ground, tags: [music], world: radio}
+  # ground, any
+  - {phrase: by the window, class: ground, tags: [light]}
+  - {phrase: by the lamp, class: ground, tags: [light, night]}
+  - {phrase: in the doorway, class: ground, tags: [greeting, farewell]}
+  - {phrase: at the crossroads, class: ground, tags: [wandering]}
+  - {phrase: in the dark, class: ground, tags: [dark, night]}
+  # aquatic, zen
+  - {phrase: on the dark pond, class: aquatic, tags: [water, night], world: zen}
+  - {phrase: in the reeds, class: aquatic, tags: [water], world: zen}
+  - {phrase: in the river, class: aquatic, tags: [water, wandering], world: zen}
+  - {phrase: on the lake, class: aquatic, tags: [water, stillness], world: zen}
+  - {phrase: in the rain, class: aquatic, tags: [water], world: zen}
+  - {phrase: under the ice, class: aquatic, tags: [winter], world: zen}
+  - {phrase: by the shore, class: aquatic, tags: [water], world: zen}
+  - {phrase: down the stream, class: aquatic, tags: [water], world: zen}
+  - {phrase: at the waterfall, class: aquatic, tags: [water, sound], world: zen}
+  - {phrase: in the koi pond, class: aquatic, tags: [water], world: zen}
+  - {phrase: on the wet stones, class: aquatic, tags: [water], world: zen}
+  - {phrase: in the old well, class: aquatic, tags: [emptiness], world: zen}
+  - {phrase: in the teacup, class: aquatic, tags: [gratitude], world: zen}
+  # aquatic, radio
+  - {phrase: on the carrier wave, class: aquatic, tags: [wandering], world: radio}
+  - {phrase: down the night stream, class: aquatic, tags: [night, music], world: radio}
+  - {phrase: in the sea of hiss, class: aquatic, tags: [sound], world: radio}
