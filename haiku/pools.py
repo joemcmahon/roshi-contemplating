@@ -17,6 +17,8 @@ log = logging.getLogger("roshi.pools")
 
 T = TypeVar("T")
 
+MAX_CHARS = 2000  # Discord refuses longer messages
+
 
 class Deck(Generic[T]):
     """Deals every item once, in shuffled order, before any repeats.
@@ -72,10 +74,21 @@ def _read_lines(path: Path) -> list[tuple[int, str]] | None:
     return out
 
 
+def _too_long(name: str, n: int, sent: str) -> bool:
+    if len(sent) <= MAX_CHARS:
+        return False
+    log.warning("%s line %d: %d characters, over Discord's %d limit; skipped",
+                name, n, len(sent), MAX_CHARS)
+    return True
+
+
 def load_lines_file(path: Path) -> list[str]:
     """One reply per line."""
     lines = _read_lines(path)
-    return [text for _, text in lines] if lines else []
+    if not lines:
+        return []
+    name = Path(path).name
+    return [text for n, text in lines if not _too_long(name, n, text)]
 
 
 def load_haiku_file(path: Path, counter: SyllableCounter) -> list[tuple[str, str, str]]:
@@ -92,6 +105,8 @@ def load_haiku_file(path: Path, counter: SyllableCounter) -> list[tuple[str, str
                         name, n, text)
             continue
         haiku = (parts[0], parts[1], parts[2])
+        if _too_long(name, n, "\n".join(haiku)):
+            continue
         try:
             counts = [counter.count_text(p) for p in haiku]
         except UnknownWordError as e:

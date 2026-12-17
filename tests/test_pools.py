@@ -135,8 +135,31 @@ def test_lines_file(tmp_path):
     assert load_lines_file(p) == ["word.", "noted."]
 
 
-def test_shipped_files_load():
-    assert load_haiku_file(DATA / "haiku.txt", counter) == []
+def test_shipped_files_load(caplog):
+    """Mike's files load with no skipped lines, whatever he has written."""
+    haiku = load_haiku_file(DATA / "haiku.txt", counter)
+    assert all(len(h) == 3 and all(h) for h in haiku)
+    skipped = [r for r in caplog.records if r.name == "roshi.pools" and r.levelno == logging.WARNING]
+    assert not skipped
     replies = load_lines_file(DATA / "replies.txt")
     assert len(replies) == 9
     assert "sorry, I was napping" in replies
+
+
+def test_overlong_reply_skipped_with_warning(tmp_path, caplog):
+    """Discord refuses messages over 2000 characters; that would be a silent failure."""
+    from haiku.pools import MAX_CHARS
+    assert MAX_CHARS == 2000
+    p = write(tmp_path, "replies.txt", "noted.\n" + "x" * 2001 + "\n" + "y" * 2000 + "\n")
+    got = load_lines_file(p)
+    assert got == ["noted.", "y" * 2000]
+    w = warnings(caplog)
+    assert len(w) == 1 and "line 2" in w[0] and "replies.txt" in w[0]
+
+
+def test_overlong_haiku_skipped_with_warning(tmp_path, caplog):
+    long = "z" * 1000
+    p = write(tmp_path, "haiku.txt", f"{long} / {long} / z\na / b / c\n")  # 2003 chars once joined
+    assert load_haiku_file(p, counter) == [("a", "b", "c")]
+    w = warnings(caplog)
+    assert len(w) == 1 and "line 1" in w[0]

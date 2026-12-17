@@ -1,5 +1,6 @@
 """tools/check_pools.py: what Mike runs before a deploy."""
 
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -14,7 +15,7 @@ def test_check_pools_clean_on_shipped_data(capsys):
     assert main(["check_pools.py", str(DATA)]) == 0
     out = capsys.readouterr().out
     assert "generated: weight 50" in out
-    assert "haiku:haiku.txt: 0 items, weight 30" in out
+    assert re.search(r"^haiku:haiku\.txt: \d+ items, weight 30$", out, re.M)
     assert "lines:replies.txt: 9 items, weight 20" in out
 
 
