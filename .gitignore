@@ -7,3 +7,8 @@ venv/
 # Agent handoffs stay local in public repos
 docs/HANDOFF.md
 docs/archive/
+
+# Agent specs and plans stay local in public repos
+docs/superpowers/
+AGENTS.md
+CLAUDE.md
