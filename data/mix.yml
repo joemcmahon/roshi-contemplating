@@ -6,6 +6,6 @@
 # Files are in this folder. A file with nothing in it gives its share to the others.
 # To add a pool, add an entry (e.g. {kind: lines, file: goodnight.txt, weight: 5}).
 # Check changes with:  python tools/check_pools.py
-- {kind: generated, weight: 50}
-- {kind: haiku, file: haiku.txt, weight: 30}
-- {kind: lines, file: replies.txt, weight: 20}
+- {kind: generated, weight: 60}
+- {kind: haiku, file: haiku.txt, weight: 15}
+- {kind: lines, file: replies.txt, weight: 25}
