@@ -39,8 +39,10 @@ def test_kinds():
 
 def test_shipped_mix_loads():
     m = load_mix(DATA / "mix.yml", DATA, counter, random.Random(0))
-    assert [(s.kind, s.weight, s.file) for s in m.sources] == [
-        ("generated", 50, None), ("haiku", 30, "haiku.txt"), ("lines", 20, "replies.txt")]
+    # Weights are Mike's to change, so don't pin their values.
+    assert [(s.kind, s.file) for s in m.sources] == [
+        ("generated", None), ("haiku", "haiku.txt"), ("lines", "replies.txt")]
+    assert all(s.weight > 0 for s in m.sources)
 
 
 def test_pick_follows_weights(tmp_path):
